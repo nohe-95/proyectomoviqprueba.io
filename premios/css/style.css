@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+:root{
+	--color-primary:#c60102;
+	--color-body:#fff;
+	--color-background:#000;
+	--color-btn:#c60102;
+}
+
+.navbar-brand{
+	width: 80px;
+	height: auto;
+}
+
+body{
+	font-family: "Open Sans", sans-serif;
+	font-size: 14px;
+	color: var(--color-body);
+	line-height: 1.7;
+	background-color: var(--color-background);
+}
+
+header{
+	background-color: var(--color-background);
+}
+
+#hero{
+	font-family: "League Spartan", sans-serif;
+	background-image: url("../img/oscars-escenario.jpg") !important;
+	background-size: cover;
+	background-position: center;
+	background-color: rgba(0,0,0,0.40);
+	background-blend-mode: multiply;
+	padding: 10% 0;
+	text-align: center;
+}
+
+.btn-primary{
+	background-color: var(--color-primary);
+	text-transform: uppercase;
+	font-size: 14px;
+	letter-spacing: 1px;
+	font-weight: 500;
+	border-radius: 10px;
+	padding: 15px 30px;
+}
+
+#card{
+	background-color: var(--color-background);
+}
+
+.titulo .texto{
+	text-align: left;
+}
+
+#nominaciones{
+	background-color: var(--color-background);
+	background-size: cover;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #222;
+    margin: 0;
+}
+
+.tab-arrow {
+    background: none;
+    border: none;
+    color: var(--color-body);
+    font-size: 18px;
+    cursor: pointer;
+    padding: 0 5px;
+}
+
+#nominaciones h2{
+	font-size: 30px;
+	padding: 20px 0;
+}
+
+.tab-btn{
+	background: none;
+	border: none;
+	color: var(--color-body);
+	font-size: 15px;
+	cursor: pointer;
+	padding: 5px 5px;
+}
+
+#ganadores-banner{
+	background-color: var(--color-background);
+	color: var(--color-body);
+	background-size: cover;
+	padding: 10px;
+	margin-top: 100px;
+	margin-bottom: 100px;
+}
+
+#texto-nominaciones{
+	background-color: var(--color-background);
+	background-size: cover;
+}
+
+#tabsContainer{
+	word-spacing: 10px;
+}
+
+.texto-mt-3{
+	font-size: 20px;
+	padding: 20px 20px;
+}
+
+#card p{
+	font-size: 15px;
+}
+
+hr{
+	background-color: var(--color-background);
+	color: var(--color-body);
+}
+
+.tab-btn:hover{
+	background-color: var(--color-btn);
+	color: #fff;
+	border-radius: 10px;
+}
+
+.tab-btn.active{
+    background-color: var(--color-btn);
+    color: #fff;
+    border-radius: 10px;
+}
+
+.fecha-caja{
+	font-size: 30px;
+	display: inline-block;
+	background-color: var(--color-btn);
+	color: var(--color-body);
+	padding: 8px 18px;
+    border-radius: 4px;
+    margin: 0 5px;
+}
+
+#ganadores-banner p{
+	font-size: 16px;
+	padding: 8px;
+	margin: 8px;
+}
+
+#ganadores-banner h1{
+	font-family: "League Spartan", sans-serif;
+	font-size: 50px;
+}
+
+footer{
+padding:40px 0;
+border-top:1px solid #111;
+margin-top:60px;
+text-align:center;
+}
